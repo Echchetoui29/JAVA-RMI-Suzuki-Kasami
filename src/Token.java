@@ -12,7 +12,7 @@ class Token implements Serializable {
     public Queue<Integer> queue;
 
     public Token(int numNodes) {
-        this.LN = new int[numNodes];
+        this.LN = new int[numNodes] ;
         this.queue = new LinkedList<>();
     }
 
